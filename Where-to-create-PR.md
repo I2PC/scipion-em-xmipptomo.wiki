@@ -1,2 +1,2 @@
-* Devel branch used to merge code dependent on C++, or incompatible with current Xmipp release
-* Master branch will be updated each Xmipp release (each 3-4 months). If you want to merge C++ code or related to C++, please, be sure would work in master and then create the PR.
+* **Devel branch** used to merge code dependent on C++, or incompatible with current Xmipp release
+* **Master branch** will be updated each Xmipp release (each 3-4 months). If you want to merge C++ code or related to C++, please, be sure would work in master and then create the PR.
